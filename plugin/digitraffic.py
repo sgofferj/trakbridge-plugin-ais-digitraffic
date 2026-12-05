@@ -169,7 +169,7 @@ class DigitrafficAISPlugin(BaseGPSPlugin):  # type: ignore[misc]
             "display_name": "Digitraffic AIS Plugin",
             "description": "Get AIS data from Digitraffic MQTT over WebSockets",
             "icon": "fas fa-ship",
-            "category": "custom",
+            "category": "osint",
             "min_poll_interval": 5,
             "hide_cot_type": True,
             "config_fields": [
