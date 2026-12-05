@@ -1,6 +1,6 @@
 id: ais_digitraffic
 name: Digitraffic AIS Plugin
-version: "0.2.1"
+version: "0.2.2"
 entry_point: plugin/digitraffic.py
 class_name: DigitrafficAISPlugin
 description: "AIS vessel tracking via Digitraffic MQTT"
@@ -8,6 +8,6 @@ icon: "fas fa-ship"
 author: Stefan Gofferje
 plugin_type: gps
 tier: community
-min_trakbridge_version: "2.0.0"
+min_trakbridge_version: "2.3.0"
 extra_files:
   - aiscountries.json
